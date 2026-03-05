@@ -1,0 +1,189 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width:100%;
+}
+
+.main1{
+    width:100%;
+    height:550px;
+    background-image:url("https://img.freepik.com/premium-photo/laptop-typing-blue-desk_343170-19292.jpg");
+    background-size:cover;
+    color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    border-bottom:1px solid gray;
+}
+
+.navbar h2{
+    font-size:30px;
+    color:rgb(2,158,255);
+}
+
+.navbar div{
+    width:50%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar h3{
+    cursor:pointer;
+}
+
+.navbar h3:hover{
+    color:brown;
+}
+
+/* HERO */
+
+.m1box{
+    height:85%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    text-align:center;
+}
+
+.m1box form{
+    display:flex;
+    gap:10px;
+}
+
+.m1box input{
+    padding:12px 18px;
+    border:none;
+    border-radius:40px;
+    outline:none;
+}
+
+.m1box button{
+    padding:12px 25px;
+    border:none;
+    background:blue;
+    color:white;
+    border-radius:40px;
+    cursor:pointer;
+}
+
+/* CATEGORIES */
+
+.main2{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding:60px 0;
+}
+
+.m2box{
+    display:flex;
+    justify-content:space-between;
+}
+
+.m2box div{
+    width:15%;
+    background:aliceblue;
+    padding:20px;
+    border-radius:10px;
+}
+
+.m2box div:hover{
+    background:cornflowerblue;
+    color:white;
+}
+
+.m2box span{
+    display:inline-block;
+    margin-top:10px;
+    background:white;
+    padding:4px 15px;
+    border-radius:20px;
+}
+
+/* RECENT PLACES */
+
+.main3{
+    width:100%;
+    background:#eee;
+    padding:60px 0;
+    text-align:center;
+}
+
+.m3box{
+    width:80%;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:space-between;
+}
+
+.m3box div{
+    width:32%;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.m3box div:hover{
+    border:3px solid orange;
+}
+
+/* BLOG */
+
+.main5{
+    width:100%;
+    background:#ddd;
+    padding:60px 0;
+    text-align:center;
+}
+
+.m5box{
+    width:80%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+}
+
+.m5box div{
+    width:32%;
+    height:220px;
+    background:#444;
+    color:white;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:end;
+    border-radius:10px;
+}
+
+.m5box div:hover{
+    border:4px solid navy;
+}
+
+/* FOOTER */
+
+.main6{
+    background:black;
+    color:white;
+    padding:40px 0;
+    text-align:center;
+}
+
+.main6 p{
+    padding-top:20px;
+}
